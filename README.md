@@ -4,6 +4,8 @@ A clean, beginner-friendly CLI tool powered by **Google Gemini** (`gemini-3.5-fl
 
 It sends all eligible filenames in **one batch** to Gemini, displays a **Dry Run preview table** before touching anything, prevents overwriting duplicate files, and logs every move so you can **undo the last run** anytime.
 
+![AI File Organizer CLI Demo](docs/cli-demo.png)
+
 ## Quick Start
 
 Install the tool once in editable mode:
