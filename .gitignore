@@ -1,0 +1,9 @@
+.env
+__pycache__/
+.pytest_cache/
+Inbox/
+Organized/
+move_history.csv
+.venv/
+.vscode/
+*.egg-info/
